@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+
+<head>
+    <script>document.documentElement.classList.remove("no-js")</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A collection of quotes from philosophers, artists, and writers. You can filter the list by author or tag to view related quotes." />
+    <title>Filter Quotes</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+    <link rel="manifest" href="./site.webmanifest">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./index.js" type="module"></script>
+</head>
+
+<body>
+    <div id="loader" class="loader"><span class="visually-hidden">The page is loading...</span></div>
+    <span class="visually-hidden" aria-live="polite" aria-hidden="true" id="page-loaded"></span>
+    <a href="#main-content" class="element-invisible element-focusable skip-link">Skip to main content</a>
+
+    <div class="theme-toggler">
+        <p class="light">Light<span class="visually-hidden"> theme inactive</span></p><button type="button"
+            aria-pressed="true" aria-label="Toggle theme"><span></span></button>
+        <p class="dark">Dark<span class="visually-hidden"> theme active</span></p>
+    </div>
+
+    <header class="header">
+        <h1>
+            <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1200 1200" aria-hidden="true">
+                <path
+                    d="M600,0C268.629,0,0,268.629,0,600s268.629,600,600,600 s600-268.629,600-600S931.371,0,600,0z M554.077,282.422l25.781,118.727c-75.541,16.721-145.005,38.468-139.38,122.826h88.77 	v315.968H261.841V544.629C261.936,309.938,434.242,290.843,554.077,282.422z M912.305,282.422l25.854,118.727 	c-75.541,16.721-145.005,38.468-139.38,122.826h88.77v315.968H620.142V544.629C620.236,309.938,792.47,290.843,912.305,282.422z" />
+            </svg>
+            <span>Filter Quotes</span>
+        </h1>
+
+        <noscript class="container">
+            <p>JavaScript must be enabled for filtering to work!</p>
+        </noscript>
+
+    </header>
+
+    <main class="main container" id="main-content">
+
+        <h2>Quotes</h2>
+        <details class="details-container">
+            <summary>How to filter quotes</summary>
+            <div class="details-content">
+                <ul class="flow">
+                    <li>Click on an author's name (There are 2 quotes by Bertrand
+                        Russell in this list) or a tag to filter the quotes. </li>
+                    <li>Click on the <strong>active</strong> author's name or tag to restore the list,
+                        <strong>or</strong>
+                    </li>
+                    <li>click on the <em>Clear Filters</em> button.</li>
+                </ul>
+            </div>
+
+
+        </details>
+        <div class="quotes-container flow">
+            <button id="clear-filters" class="btn-clear-filters" type="button" disabled>Clear filters</button>
+            <ul>
+                <li class="quote flow">
+                    <h3>He Taught Us ...</h3>
+                    <p><q>He taught us the gods wore watch chains.</q> (Edward Degas, speaking of Gustave Moreau.)</p>
+                    <ul>
+                        <li><span>Author:</span> <button type="button">Degas</button></li>
+                        <li class="tags"><span>Tags:</span>
+                            <ul>
+                                <li>
+                                    <div class="buttons-container">
+                                        <button type="button">Gustave Moreau</button>
+                                        <button type="button">Art</button>
+                                    </div>
+
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="quote flow">
+                    <h3>Karl Popper Accused ...</h3>
+                    <p>Karl Popper accused Wittgenstein of <q>being a man eternally polishing his
+                            spectacles without ever looking through them</q>.</p>
+                    <ul>
+                        <li><span>Author:</span> <button type="button">Popper</button></li>
+                        <li class="tags"><span>Tags:</span>
+                            <ul>
+                                <li>
+                                    <div class="buttons-container">
+                                        <button type="button">Wittgenstein</button>
+                                        <button type="button">Philosophy</button>
+                                    </div>
+
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="quote flow">
+                    <h3>The Object of ...</h3>
+                    <p><q>The object of aesthetic knowledge is beauty.</q></p>
+                    <ul>
+                        <li><span>Author:</span> <button type="button">Baumgarten</button></li>
+                        <li class="tags"><span>Tags:</span>
+                            <ul>
+                                <li>
+                                    <div class="buttons-container">
+                                        <button type="button">Art</button>
+                                        <button type="button">Beauty</button>
+                                        <button type="button">Philosophy</button>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="quote flow">
+                    <h3>No Reason Why ...</h3>
+                    <p><q>There is no reason why the truth when found should be interesting.</q></p>
+                    <ul>
+                        <li><span>Author:</span> <button type="button">Bertrand Russell</button></li>
+                        <li class="tags"><span>Tags:</span>
+                            <ul>
+                                <li>
+                                    <div class="buttons-container">
+                                        <button type="button">Philosophy</button>
+                                        <button type="button">Truth</button>
+                                        <button type="button">Reason</button>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="quote flow">
+                    <h3>The Sleep of ...</h3>
+                    <p><q>The sleep of reason brings forth monsters.</q> (Inscription on an etching by Goya.)</p>
+                    <ul>
+                        <li><span>Author:</span> <button type="button">Goya</button></li>
+                        <li class="tags"><span>Tags:</span>
+                            <ul>
+                                <li>
+                                    <div class="buttons-container">
+                                        <button type="button">Art</button>
+                                        <button type="button">Reason</button>
+                                        <button type="button">Monsters</button>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="quote flow">
+                    <h3>Virtue resides in ...</h3>
+                    <p><q>Virtue resides in the taming of a baser instinct, not in its elimination.</p>
+                    <ul>
+                        <li><span>Author:</span> <button type="button">Clive James</button></li>
+                        <li class="tags"><span>Tags:</span>
+                            <ul>
+                                <li>
+                                    <div class="buttons-container">
+                                        <button type="button">Virtue</button>
+                                        <button type="button">Instinct</button>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="quote flow">
+                    <h3>Science is ...</h3>
+                    <p><q>Science is what we know, and philosophy is what we don't know.</q></p>
+                    <ul>
+                        <li><span>Author:</span> <button type="button">Bertrand Russell</button></li>
+                        <li class="tags"><span>Tags:</span>
+                            <ul>
+                                <li>
+                                    <div class="buttons-container">
+                                        <button type="button">Philosophy</button>
+                                        <button type="button">Science</button>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="quote flow">
+                    <h3>Beauty is ...</h3>
+                    <p><q>Beauty is the promise of happiness.</q></p>
+                    <ul>
+                        <li><span>Author:</span> <button type="button">Stendhal</button></li>
+                        <li class="tags"><span>Tags:</span>
+                            <ul>
+                                <li>
+                                    <div class="buttons-container">
+                                        <button type="button">Beauty</button>
+                                        <button type="button">Happiness</button>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="quote flow">
+                    <h3>Whoever Fights ...</h3>
+                    <p><q>Whoever fights monsters should see to it that in the process he does not become a monster.</p>
+                    <ul>
+                        <li><span>Author:</span> <button type="button">Nietzsche</button></li>
+                        <li class="tags"><span>Tags:</span>
+                            <ul>
+                                <li>
+                                    <div class="buttons-container">
+                                        <button type="button">Philosophy</button>
+                                        <button type="button">Monsters</button>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="quote flow">
+                    <h3>People say ...</h3>
+                    <p><q>People say that life's the thing, but I prefer reading.</p>
+                    <ul>
+                        <li><span>Author:</span> <button type="button">Logan Pearsall Smith</button></li>
+                        <li class="tags"><span>Tags:</span>
+                            <ul>
+                                <li>
+                                    <div class="buttons-container">
+                                        <button type="button">Reading</button>
+                                        <button type="button">Life</button>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="quote flow">
+                    <h3>Hypocrisy is ...</h3>
+                    <p><q>Hypocrisy is the tribute that vice pays to virtue.</p>
+                    <ul>
+                        <li><span>Author:</span> <button type="button">La Rochefoucauld</button></li>
+                        <li class="tags"><span>Tags:</span>
+                            <ul>
+                                <li>
+                                    <div class="buttons-container">
+                                        <button type="button">Hypocrisy</button>
+                                        <button type="button">Vice</button>
+                                        <button type="button">Virtue</button>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <a href="https://github.com/chrisnajman/filter-quotes" target="_blank" rel="noopener noreferrer">
+            GitHub Repository
+        </a>
+    </footer>
+
+</body>
+
+</html>

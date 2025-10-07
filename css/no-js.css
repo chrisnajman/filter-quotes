@@ -1,0 +1,18 @@
+.no-js {
+    & .theme-toggler,
+    & .details-container,
+    & .loader,
+    & .loader::after {
+        display: none;
+    }
+}
+
+noscript p {
+    width: fit-content;
+    margin-inline: auto;
+    border: 3px solid var(--warning);
+    background-color: var(--body-fg);
+    color: var(--el-bg);
+    padding: 1em 1.5em;
+    border-radius: 0.75rem;
+}
