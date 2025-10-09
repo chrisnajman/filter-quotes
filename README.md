@@ -78,11 +78,10 @@ The JavaScript has been split into separate modules, improving code modularity:
 
 - ARIA attributes (`aria-expanded`) dynamically updated on all `<summary>` elements.
 - Escape key support: closes the open `<details>` and returns focus to its `<summary>`.
-- Clicking outside a `<nav>` closes only its dropdown menus.
 
 ### No JS
 
-If JavaScript is disabled, the loader animation, theme-toggler, mobile menu and filtering cease to function. However, all content remains accessible.
+If JavaScript is disabled, a warning message is displayed and the loader animation, theme-toggler, mobile menu and filtering cease to function. However, all content remains accessible.
 
 [Back to menu](#menu)
 
